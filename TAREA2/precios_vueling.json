@@ -1,0 +1,242 @@
+[
+  {
+    "consultado_en": "2026-12-08T18:30:40",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-01",
+    "precio": "54",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:40",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-02",
+    "precio": "59",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:40",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-03",
+    "precio": "30",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:40",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-04",
+    "precio": "59",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:40",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-05",
+    "precio": "89",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:40",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-06",
+    "precio": "43",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:40",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-07",
+    "precio": "49",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:40",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-08",
+    "precio": "37",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:40",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-09",
+    "precio": "43",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:40",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-10",
+    "precio": "64",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-11",
+    "precio": "37",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-12",
+    "precio": "64",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-13",
+    "precio": "43",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-14",
+    "precio": "30",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-15",
+    "precio": "30",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-16",
+    "precio": "30",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-17",
+    "precio": "59",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-18",
+    "precio": "43",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-19",
+    "precio": "43",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-20",
+    "precio": "43",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-21",
+    "precio": "37",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-22",
+    "precio": "37",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-23",
+    "precio": "74",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-24",
+    "precio": "74",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-25",
+    "precio": "43",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-26",
+    "precio": "43",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-27",
+    "precio": "43",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-28",
+    "precio": "37",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:41",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-29",
+    "precio": "29",
+    "moneda": "€"
+  },
+  {
+    "consultado_en": "2026-12-08T18:30:42",
+    "origen": "Barcelona",
+    "destino": "Vigo",
+    "fecha_salida": "2027-09-30",
+    "precio": "30",
+    "moneda": "€"
+  }
+]
