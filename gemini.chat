@@ -1,0 +1,145 @@
+{
+  "messages": [
+    {
+      "sender": "435279aef8174d39a64991f908cd6a6c",
+      "body": "@Gemini hola",
+      "time": 1797078242.548149,
+      "type": "msg",
+      "mentions": [
+        "jupyter-ai-personas::jupyter_ai_acp_client::GeminiAcpPersona"
+      ],
+      "raw_time": false,
+      "id": "b1a60a09-9c07-4f35-b13b-bdcfb64e9128"
+    },
+    {
+      "time": 1797078242.5516737,
+      "id": "fdd0f392-38d4-44e1-94b7-9b3d6dd4a844",
+      "body": "You're not configured to use Gemini yet. Please run `gemini` in a terminal to complete the setup.",
+      "mentions": [],
+      "sender": "jupyter-ai-personas::jupyter_ai_acp_client::GeminiAcpPersona",
+      "raw_time": false,
+      "type": "msg"
+    },
+    {
+      "id": "49710e09-0ca4-41a7-a300-42e3f79225db",
+      "time": 1797078242.8949897,
+      "type": "msg",
+      "sender": "jupyter-ai-personas::jupyter_ai_acp_client::GeminiAcpPersona",
+      "body": "I've opened a new terminal to help with that.",
+      "raw_time": false,
+      "mentions": []
+    },
+    {
+      "body": "@Gemini ",
+      "id": "f361a327-f85d-4123-8a01-2d30e2220961",
+      "raw_time": false,
+      "type": "msg",
+      "time": 1797078629.9191482,
+      "mentions": [
+        "jupyter-ai-personas::jupyter_ai_acp_client::GeminiAcpPersona"
+      ],
+      "sender": "435279aef8174d39a64991f908cd6a6c"
+    },
+    {
+      "time": 1797078629.9235156,
+      "id": "dd1a5036-1097-4f51-884a-0cea449808dd",
+      "sender": "jupyter-ai-personas::jupyter_ai_acp_client::GeminiAcpPersona",
+      "raw_time": false,
+      "body": "You're not configured to use Gemini yet. Please run `gemini` in a terminal to complete the setup.",
+      "type": "msg",
+      "mentions": []
+    },
+    {
+      "sender": "jupyter-ai-personas::jupyter_ai_acp_client::GeminiAcpPersona",
+      "mentions": [],
+      "raw_time": false,
+      "id": "9cf7306c-c1c9-45c7-8092-528886223695",
+      "body": "I've opened a new terminal to help with that.",
+      "time": 1797078630.1587975,
+      "type": "msg"
+    },
+    {
+      "raw_time": false,
+      "time": 1797078883.227019,
+      "sender": "435279aef8174d39a64991f908cd6a6c",
+      "body": "@Gemini ",
+      "type": "msg",
+      "id": "2b31d7f3-ac39-49d9-bf19-805c3ce857ec",
+      "mentions": [
+        "jupyter-ai-personas::jupyter_ai_acp_client::GeminiAcpPersona"
+      ]
+    },
+    {
+      "raw_time": false,
+      "body": "You're not configured to use Gemini yet. Please run `gemini` in a terminal to complete the setup.",
+      "time": 1797078883.2301302,
+      "id": "1e674d29-c6cd-4a8d-91f0-bd6f5d015d98",
+      "type": "msg",
+      "mentions": [],
+      "sender": "jupyter-ai-personas::jupyter_ai_acp_client::GeminiAcpPersona"
+    },
+    {
+      "time": 1797078883.4766011,
+      "raw_time": false,
+      "body": "I've opened a new terminal to help with that.",
+      "type": "msg",
+      "sender": "jupyter-ai-personas::jupyter_ai_acp_client::GeminiAcpPersona",
+      "mentions": [],
+      "id": "8c75162e-1ee9-4fb4-b8fb-92c2589aec25"
+    },
+    {
+      "sender": "435279aef8174d39a64991f908cd6a6c",
+      "id": "7561f116-8413-4b68-847d-760cd6afa3fb",
+      "time": 1797078925.0482714,
+      "mentions": [
+        "jupyter-ai-personas::jupyter_ai_acp_client::GeminiAcpPersona"
+      ],
+      "type": "msg",
+      "raw_time": false,
+      "body": "@Gemini hola"
+    },
+    {
+      "sender": "jupyter-ai-personas::jupyter_ai_acp_client::GeminiAcpPersona",
+      "id": "8da0d544-0768-4a9c-afa9-c7c0198ec06c",
+      "raw_time": false,
+      "mentions": [],
+      "time": 1797078925.0512207,
+      "type": "msg",
+      "body": "You're not configured to use Gemini yet. Please run `gemini` in a terminal to complete the setup."
+    }
+  ],
+  "users": {
+    "jupyter-ai-personas::jupyter_ai_acp_client::GeminiAcpPersona": {
+      "initials": null,
+      "avatar_url": "/api/ai/avatars/jupyter-ai-personas%3A%3Ajupyter_ai_acp_client%3A%3AGeminiAcpPersona",
+      "username": "jupyter-ai-personas::jupyter_ai_acp_client::GeminiAcpPersona",
+      "color": null,
+      "bot": true,
+      "display_name": "Gemini",
+      "name": "Gemini"
+    },
+    "jupyter-ai-personas::jupyter_ai_acp_client::CopilotAcpPersona": {
+      "username": "jupyter-ai-personas::jupyter_ai_acp_client::CopilotAcpPersona",
+      "initials": null,
+      "avatar_url": "/api/ai/avatars/jupyter-ai-personas%3A%3Ajupyter_ai_acp_client%3A%3ACopilotAcpPersona",
+      "color": null,
+      "display_name": "Copilot",
+      "bot": true,
+      "name": "Copilot"
+    },
+    "435279aef8174d39a64991f908cd6a6c": {
+      "color": "var(--jp-collaborator-color6)",
+      "mention_name": "Anonymous-Amalthea",
+      "name": "Anonymous Amalthea",
+      "avatar_url": null,
+      "username": "435279aef8174d39a64991f908cd6a6c",
+      "display_name": "Anonymous Amalthea",
+      "initials": "AA",
+      "bot": false
+    }
+  },
+  "attachments": {},
+  "metadata": {
+    "id": "91b853f8-4b98-4e01-b425-869701b29624"
+  }
+}

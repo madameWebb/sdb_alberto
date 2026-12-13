@@ -1,0 +1,47 @@
+{
+  "messages": [
+    {
+      "id": "c576f809-6056-4dfe-bb41-22c8d15fa8f8",
+      "type": "msg",
+      "body": "puedes leer todos estos archivos?",
+      "time": 1797075529.0858903,
+      "raw_time": false,
+      "sender": "435279aef8174d39a64991f908cd6a6c"
+    },
+    {
+      "raw_time": false,
+      "mentions": [],
+      "time": 1797075529.0904782,
+      "body": "",
+      "type": "msg",
+      "id": "e0728501-a943-4d9d-b754-d004d32f964e",
+      "sender": "jupyter-ai-personas::jupyter_ai_acp_client::CopilotAcpPersona",
+      "deleted": true
+    }
+  ],
+  "users": {
+    "jupyter-ai-personas::jupyter_ai_acp_client::CopilotAcpPersona": {
+      "bot": true,
+      "color": null,
+      "avatar_url": "/api/ai/avatars/jupyter-ai-personas%3A%3Ajupyter_ai_acp_client%3A%3ACopilotAcpPersona",
+      "initials": null,
+      "username": "jupyter-ai-personas::jupyter_ai_acp_client::CopilotAcpPersona",
+      "display_name": "Copilot",
+      "name": "Copilot"
+    },
+    "435279aef8174d39a64991f908cd6a6c": {
+      "bot": false,
+      "username": "435279aef8174d39a64991f908cd6a6c",
+      "avatar_url": null,
+      "color": "var(--jp-collaborator-color6)",
+      "initials": "AA",
+      "mention_name": "Anonymous-Amalthea",
+      "name": "Anonymous Amalthea",
+      "display_name": "Anonymous Amalthea"
+    }
+  },
+  "attachments": {},
+  "metadata": {
+    "id": "775840e1-5c7a-4131-b0c0-3cadb7676550"
+  }
+}

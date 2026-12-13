@@ -99,7 +99,70 @@
 },
 {
   "categoria": "Novedades",
-  "titulo": "CASO: EL NOVATO Comprar",
+  "titulo": "EL TESTAMENTO DIGITAL Comprar",
+  "precio_raw": "6 €",
+  "formato": "Tapa blanda",
+  "url_origen": "https://www.librouro.com/libro/listado-novedades"
+},
+{
+  "categoria": "Novedades",
+  "titulo": "Comprar",
+  "precio_raw": "6 €",
+  "formato": "Tapa blanda",
+  "url_origen": "https://www.librouro.com/libro/listado-novedades"
+},
+{
+  "categoria": "Novedades",
+  "titulo": "REVISTA LUZES 157: UN MAR DE DISCORDIA Comprar",
+  "precio_raw": "12 €",
+  "formato": "Tapa blanda",
+  "url_origen": "https://www.librouro.com/libro/listado-novedades"
+},
+{
+  "categoria": "Novedades",
+  "titulo": "Comprar",
+  "precio_raw": "12 €",
+  "formato": "Tapa blanda",
+  "url_origen": "https://www.librouro.com/libro/listado-novedades"
+},
+{
+  "categoria": "Novedades",
+  "titulo": "ARTISTAS, MUSAS Y AGITADORAS CULTURALES Comprar",
+  "precio_raw": "24 €",
+  "formato": "Tapa blanda",
+  "url_origen": "https://www.librouro.com/libro/listado-novedades"
+},
+{
+  "categoria": "Novedades",
+  "titulo": "Comprar",
+  "precio_raw": "24 €",
+  "formato": "Tapa blanda",
+  "url_origen": "https://www.librouro.com/libro/listado-novedades"
+},
+{
+  "categoria": "Novedades",
+  "titulo": "CAMINAR Comprar",
+  "precio_raw": "12 €",
+  "formato": "Tapa blanda",
+  "url_origen": "https://www.librouro.com/libro/listado-novedades"
+},
+{
+  "categoria": "Novedades",
+  "titulo": "DOÑA MARIANA PINEDA. NARRACIÓN DE SU VIDA? Comprar",
+  "precio_raw": "15 €",
+  "formato": "Tapa blanda",
+  "url_origen": "https://www.librouro.com/libro/listado-novedades"
+},
+{
+  "categoria": "Novedades",
+  "titulo": "Comprar",
+  "precio_raw": "15 €",
+  "formato": "Tapa blanda",
+  "url_origen": "https://www.librouro.com/libro/listado-novedades"
+},
+{
+  "categoria": "Novedades",
+  "titulo": "FUEGO OCULTO Comprar",
   "precio_raw": "8 €",
   "formato": "Tapa blanda",
   "url_origen": "https://www.librouro.com/libro/listado-novedades"
@@ -113,56 +176,21 @@
 },
 {
   "categoria": "Novedades",
-  "titulo": "FILOSOFIA ZOOLOGICA Comprar",
-  "precio_raw": "5 €",
+  "titulo": "GAZA: LA TRANSUBSTANCIACIÓN DE UNA GUERRA Comprar",
+  "precio_raw": "14 €",
   "formato": "Tapa blanda",
   "url_origen": "https://www.librouro.com/libro/listado-novedades"
 },
 {
   "categoria": "Novedades",
   "titulo": "Comprar",
-  "precio_raw": "5 €",
+  "precio_raw": "14 €",
   "formato": "Tapa blanda",
   "url_origen": "https://www.librouro.com/libro/listado-novedades"
 },
 {
   "categoria": "Novedades",
-  "titulo": "CÓRRER PER SER LLIURE Comprar",
-  "precio_raw": "9.95 €",
-  "formato": "Tapa blanda",
-  "url_origen": "https://www.librouro.com/libro/listado-novedades"
-},
-{
-  "categoria": "Novedades",
-  "titulo": "Comprar",
-  "precio_raw": "9.95 €",
-  "formato": "Tapa blanda",
-  "url_origen": "https://www.librouro.com/libro/listado-novedades"
-},
-{
-  "categoria": "Novedades",
-  "titulo": "EL JERSEI Comprar",
-  "precio_raw": "9.95 €",
-  "formato": "Tapa blanda",
-  "url_origen": "https://www.librouro.com/libro/listado-novedades"
-},
-{
-  "categoria": "Novedades",
-  "titulo": "ENTRE CHALES Y SECRETOS Comprar",
-  "precio_raw": "17.95 €",
-  "formato": "Tapa blanda",
-  "url_origen": "https://www.librouro.com/libro/listado-novedades"
-},
-{
-  "categoria": "Novedades",
-  "titulo": "Comprar",
-  "precio_raw": "17.95 €",
-  "formato": "Tapa blanda",
-  "url_origen": "https://www.librouro.com/libro/listado-novedades"
-},
-{
-  "categoria": "Novedades",
-  "titulo": "HARRY POTTER I LA PEDRA FILOSOFAL (CARTONÉ) Comprar",
+  "titulo": "GESTION DE RECURSOS HUMANOS. RECURSOS HUMANOS, HABILIDADES SOCIALES Y SEGURIDAD Comprar",
   "precio_raw": "9 €",
   "formato": "Tapa blanda",
   "url_origen": "https://www.librouro.com/libro/listado-novedades"
@@ -176,78 +204,36 @@
 },
 {
   "categoria": "Novedades",
-  "titulo": "LA RODA DE LA FESTA Comprar",
-  "precio_raw": "16 €",
+  "titulo": "JULIUS NYERERE Comprar",
+  "precio_raw": "8 €",
+  "formato": "Tapa blanda",
+  "url_origen": "https://www.librouro.com/libro/listado-novedades"
+},
+{
+  "categoria": "Novedades",
+  "titulo": "METODO DIVERLEXIA 4 Comprar",
+  "precio_raw": "29.95 €",
   "formato": "Tapa blanda",
   "url_origen": "https://www.librouro.com/libro/listado-novedades"
 },
 {
   "categoria": "Novedades",
   "titulo": "Comprar",
-  "precio_raw": "16 €",
+  "precio_raw": "29.95 €",
   "formato": "Tapa blanda",
   "url_origen": "https://www.librouro.com/libro/listado-novedades"
 },
 {
   "categoria": "Novedades",
-  "titulo": "VIATGES I FLORS Comprar",
-  "precio_raw": "11.95 €",
+  "titulo": "ADOLESCENCIA, REDES SOCIALES Y VIOLENCIA DE GÈNERO DIGITAL Comprar",
+  "precio_raw": "9 €",
   "formato": "Tapa blanda",
   "url_origen": "https://www.librouro.com/libro/listado-novedades"
 },
 {
   "categoria": "Novedades",
-  "titulo": "Comprar",
-  "precio_raw": "11.95 €",
-  "formato": "Tapa blanda",
-  "url_origen": "https://www.librouro.com/libro/listado-novedades"
-},
-{
-  "categoria": "Novedades",
-  "titulo": "VISION DE EDA, LA Comprar",
-  "precio_raw": "5 €",
-  "formato": "Tapa blanda",
-  "url_origen": "https://www.librouro.com/libro/listado-novedades"
-},
-{
-  "categoria": "Novedades",
-  "titulo": "YULIANA, CRÓNICA DE UNA HISTORIA DE AMOR Comprar",
-  "precio_raw": "19.95 €",
-  "formato": "Tapa blanda",
-  "url_origen": "https://www.librouro.com/libro/listado-novedades"
-},
-{
-  "categoria": "Novedades",
-  "titulo": "Comprar",
-  "precio_raw": "19.95 €",
-  "formato": "Tapa blanda",
-  "url_origen": "https://www.librouro.com/libro/listado-novedades"
-},
-{
-  "categoria": "Novedades",
-  "titulo": "ATLAS Y CRONOS Comprar",
-  "precio_raw": "7 €",
-  "formato": "Tapa blanda",
-  "url_origen": "https://www.librouro.com/libro/listado-novedades"
-},
-{
-  "categoria": "Novedades",
-  "titulo": "Comprar",
-  "precio_raw": "7 €",
-  "formato": "Tapa blanda",
-  "url_origen": "https://www.librouro.com/libro/listado-novedades"
-},
-{
-  "categoria": "Novedades",
-  "titulo": "COMUNICACIONES AMBIENTALES SIMBOLICAS Comprar",
-  "precio_raw": "18 €",
-  "formato": "Tapa blanda",
-  "url_origen": "https://www.librouro.com/libro/listado-novedades"
-},
-{
-  "categoria": "Novedades",
-  "titulo": "Comprar",
-  "precio_raw": "18 €",
+  "titulo": "EL ÁGUILA Y EL COMPÁS Comprar",
+  "precio_raw": "29.95 €",
   "formato": "Tapa blanda",
   "url_origen": "https://www.librouro.com/libro/listado-novedades"
 }
